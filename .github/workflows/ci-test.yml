@@ -139,6 +139,7 @@ on:
           - gtk-shim-focus-events
           - gtk-shim-event-propagation
           - gtk-shim-menu-bar
+          - gtk-shim-menu-items
 
 jobs:
   build-wasm:
